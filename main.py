@@ -12,7 +12,7 @@ The tilt is contrarian: every 8 bars each symbol is scored on its
 recent 6h/12h/24h move (weighted toward the shorter horizon) minus a
 volatility penalty, and target weights go as exp(-K * score). Hourly
 crypto moves overshoot in both directions and partially revert, so
-recent winners are trimmed and laggards topped up. A 2.5%-of-equity
+recent winners are trimmed and laggards topped up. A 2.2%-of-equity
 no-trade band keeps fees, slippage and pool impact from eating the
 tilt; sells go out first and the buys they fund wait one bar, because
 same-reply sell proceeds cannot fund buys. Past an 18% drawdown from
@@ -30,7 +30,7 @@ TARGET_EXPOSURE = 0.99
 REBALANCE_EVERY = 8
 TILT_K = 16.0
 VOL_PENALTY = 0.25
-NO_TRADE_BAND = 0.025
+NO_TRADE_BAND = 0.022
 CAP_HEADROOM = 0.005
 DRAWDOWN_TRIP = 0.18
 PAUSE_BARS = 12

@@ -10,7 +10,7 @@ Solana 1H Bar Paper Sprint (Dec 23) entry — a deterministic long-only paper-tr
 
 - Stays about 99% invested across the whole universe from the first tradable bar, so cash drag cannot lose to the baseline in a rally.
 - Every 8 bars it tilts cross-sectionally against the recent 6h/12h/24h move (volatility-penalised, weights proportional to exp(-16*score), capped just under the per-symbol weight cap): trimming recent winners, topping up laggards, because hourly crypto moves overshoot and partially revert.
-- A 2.5%-of-equity no-trade band keeps fees, slippage and pool impact from eating the tilt; sells go first and the buys they fund follow on the next bar, since same-reply proceeds cannot fund buys.
+- A 2.2%-of-equity no-trade band keeps fees, slippage and pool impact from eating the tilt; sells go first and the buys they fund follow on the next bar, since same-reply proceeds cannot fund buys.
 - Drawdown guard: past 18% below peak equity, half of every position is sold and rebalancing pauses 12 bars; a late-window rotation guarantees the minimum trade count.
 
 ## Run it
